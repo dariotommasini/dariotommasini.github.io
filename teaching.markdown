@@ -31,6 +31,6 @@ This foundational course explores the biological basis of behavior, covering top
 
 ## Teaching Philosophy
 
-I focus on teaching through small, easily digestible examples. I love visuals so my slides are always big on visuals and have minimal text!
+I break down complex ideas into small, easily digestible examples so students can build confidence step-by-step. My slides rely heavily on high-impact visuals and minimal text to keep cognitive load low and engagement high.
 
 
