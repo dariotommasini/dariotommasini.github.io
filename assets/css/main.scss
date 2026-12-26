@@ -14,3 +14,34 @@
 .sidebar.sticky {
   width: 150px;
 }
+
+/* Conferences page: space between entries */
+.conference-entry {
+  margin-bottom: 3em;
+  padding-bottom: 2em;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.conference-entry:last-child {
+  border-bottom: none;
+}
+
+/* keep floated photos inside their own entry */
+.conference-entry::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.conference-entry img {
+  margin-bottom: 1em;
+}
+
+.conference-entry img[style*="float: left"] {
+  margin-right: 1.5em !important;
+}
+
+.conference-entry img[style*="float: right"] {
+  margin-left: 1.5em;
+  margin-right: 0 !important;
+}
