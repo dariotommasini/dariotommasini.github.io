@@ -33,15 +33,18 @@
   clear: both;
 }
 
-.conference-entry img {
+/* Photos in page content: same margins on every page */
+.page__content img {
   margin-bottom: 1em;
 }
 
-.conference-entry img[style*="float: left"] {
+.page__content img[style*="float: left"],
+.page__content img[style*="float:left"] {
   margin-right: 1.5em !important;
 }
 
-.conference-entry img[style*="float: right"] {
+.page__content img[style*="float: right"],
+.page__content img[style*="float:right"] {
   margin-left: 1.5em;
   margin-right: 0 !important;
 }
