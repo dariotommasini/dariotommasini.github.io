@@ -6,7 +6,7 @@ layout: single
 title: Favorite quotes
 ---
 
-I've had the privelege to work with many great people, who have said some really fun things. Here are a few of my favorites!
+I've had the privilege to work with many great people, who have said some really fun things. Here are a few of my favorites!
 
 * *"When you fail, you have two options: try harder or redefine success"* <br>– Anonymous Student
 

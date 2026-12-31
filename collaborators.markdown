@@ -6,7 +6,7 @@ layout: single
 title: Collaborators
 ---
 
-I've had the privelege to work with many great scientists. I have also had the privelege to teach many terrific students! Here are most of them:
+I've had the privilege to work with many great scientists. I have also had the privilege to teach many terrific students! Here are most of them:
 
 ## Mentors & PIs
 
@@ -40,7 +40,7 @@ I've had the privelege to work with many great scientists. I have also had the p
 | Tom Baden | University of Sussex |
 | Milica Margeta | Harvard University |
 | Humsa Venkatesh | Harvard University |
-| Sandro Da Mesquita | Harvard University |
+| Sandro Da Mesquita | Mayo Clinic |
 | Greg Schwartz | Northwestern University |
 | Julia Fadjukov | Northwestern University |
 | Zhigang He | Harvard Medical School |

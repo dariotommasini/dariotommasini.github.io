@@ -9,11 +9,11 @@ title: Conferences
 As a Ph.D. student, I have attended several fantastic conferences and workshops, both in the US and abroad! Here are some highlights: 
 
 <div class="conference-entry" markdown="1">
-**Federation of American Societies for Experimental Biology (FASEB) – Sacramento, California (2026).** This was my first retina-centric conference and it was super nice to meet all the wonderful faculty in this field. We heard excellent talks from Jeremy Kay, Rachana Somaiya, Maureen McCall, EJ Chichilnisky, Fred Rieke, and many others. I found especially exciting and novel the talk by Daniel Palanker, who is developing subretinal implants to help restore vision in blind patients. I was suprised to hear that some patients have had these implants for over 5 years and their vision is still stable. This conference also unveiled the EyeWireII resource recently released on BioRxiv, a major resource for retinal research.
+**Federation of American Societies for Experimental Biology (FASEB) – Sacramento, California (2026).** This was my first retina-centric conference and it was super nice to meet all the wonderful faculty in this field. We heard excellent talks from Jeremy Kay, Rachana Somaiya, Maureen McCall, EJ Chichilnisky, Fred Rieke, and many others. I found especially exciting and novel the talk by Daniel Palanker, who is developing subretinal implants to help restore vision in blind patients. I was surprised to hear that some patients have had these implants for over 5 years and their vision is still stable. This conference also unveiled the EyeWireII resource recently released on bioRxiv, a major resource for retinal research.
 
 <img src="files/faseb-ew2.png" alt="Eyewire2 team and collaborators at the FASEB 2026 meeting">
 
-This picture shows members of the EyeWireII core team and members of collaboratoring labs that reunited at the FASEB 2026 meeting.
+This picture shows members of the EyeWireII core team and members of collaborating labs that reunited at the FASEB 2026 meeting.
 </div>
 
 <div class="conference-entry" markdown="1">
@@ -37,7 +37,7 @@ This picture shows members of the EyeWireII core team and members of collaborato
 <div class="conference-entry" markdown="1">
 <img src="files/grc_2024.jpg" alt="Description" style="float: right; margin-right: 10px; width: 400px;">
 
-**Gordon Research Conference, Lucca Italy (2024).** I presented a poster on amacrine cell evolution. I met many cool researchers working on visual system development and got to enjoy an italian sandwich in Florence! I had a great time hanging out with my lab mates in Italy: Matthew Po, Josh Hahn, and Sal Butrus.
+**Gordon Research Conference, Lucca Italy (2024).** I presented a poster on amacrine cell evolution. I met many cool researchers working on visual system development and got to enjoy an Italian sandwich in Florence! I had a great time hanging out with my lab mates in Italy: Matthew Po, Josh Hahn, and Sal Butrus.
 </div>
 
 <div class="conference-entry" markdown="1">
